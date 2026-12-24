@@ -1,0 +1,610 @@
+{
+  "title": "How BlackRock Quietly Owns Almost Everything You Buy",
+  "channel": "Notebook Trillions",
+  "target_fps": 24,
+  "resolution": [1920, 1080],
+  "segments": [
+    {
+      "segment_id": 1,
+      "module": "scene_01_hook",
+      "slug": "morning_corkboard_hook",
+      "nominal_window": "0:00-0:55",
+      "beats": [
+        {
+          "beat_id": "S1_B01",
+          "type": "narration",
+          "text": "Think about the first twenty minutes of your morning.",
+          "visual_tag": "morning_bedroom_dawn",
+          "sfx": "room_ambience_tick"
+        },
+        {
+          "beat_id": "S1_B02",
+          "type": "narration",
+          "text": "Your alarm goes off on an iPhone. That's Apple.",
+          "visual_tag": "iphone_alarm_macro",
+          "diegetic_label": "APPLE",
+          "sfx": "iphone_alarm_buzz"
+        },
+        {
+          "beat_id": "S1_B03",
+          "type": "narration",
+          "text": "You brush your teeth with Crest or Oral-B—Procter & Gamble.",
+          "visual_tag": "bathroom_toothbrush_mirror",
+          "diegetic_label": "PROCTER & GAMBLE",
+          "sfx": "toothbrush_scrub"
+        },
+        {
+          "beat_id": "S1_B04",
+          "type": "narration",
+          "text": "You grab a Coke, a Pepsi, or a coffee on the way out, tap your Visa or Mastercard, and step over an Amazon box sitting on your porch.",
+          "visual_tag": "cafe_tap_and_amazon_porch",
+          "diegetic_label": "VISA • MASTERCARD • AMAZON",
+          "sfx": "card_tap_beep"
+        },
+        {
+          "beat_id": "S1_B05",
+          "type": "narration",
+          "text": "Five different companies. Five different industries. Completely separate brands competing for your paycheck.",
+          "visual_tag": "five_brand_pillars_split",
+          "sfx": "whoosh_snap"
+        },
+        {
+          "beat_id": "S1_B06",
+          "type": "narration",
+          "text": "Except if you pull up the shareholder list for every single one of those companies, you'll see the exact same name sitting right near the top.",
+          "visual_tag": "corkboard_red_yarn_converge",
+          "sfx": "yarn_pin_snap"
+        },
+        {
+          "beat_id": "S1_B07",
+          "type": "narration",
+          "text": "BlackRock.",
+          "visual_tag": "obsidian_blackrock_monolith_card",
+          "diegetic_label": "BLACKROCK",
+          "sfx": "deep_bass_boom"
+        },
+        {
+          "beat_id": "S1_B08",
+          "type": "narration",
+          "text": "As of late 2026, BlackRock manages roughly $15.5 trillion.",
+          "visual_tag": "diegetic_15_5t_facade_ticker",
+          "diegetic_counter": "$15.5 TRILLION",
+          "sfx": "counter_roll_high"
+        },
+        {
+          "beat_id": "S1_B09",
+          "type": "kinetic_black",
+          "text": "Not billion. Trillion.",
+          "visual_tag": "kinetic_not_billion_trillion",
+          "sfx": "marker_scribble_hit"
+        },
+        {
+          "beat_id": "S1_B10",
+          "type": "narration",
+          "text": "That's bigger than the entire economy of every country on Earth except the United States and China.",
+          "visual_tag": "world_gdp_pillars_comparison",
+          "diegetic_label": "USA  |  CHINA  |  BLACKROCK $15.5T  |  GERMANY  |  JAPAN",
+          "sfx": "stone_pillar_rise"
+        },
+        {
+          "beat_id": "S1_B11",
+          "type": "narration",
+          "text": "Now, if you've spent five minutes on TikTok or YouTube, you've probably heard the viral version of this story: \"BlackRock is a shadowy secret empire that owns the world.\"",
+          "visual_tag": "viral_phone_shadow_villain_feed",
+          "sfx": "glitch_scroll"
+        },
+        {
+          "beat_id": "S1_B12",
+          "type": "kinetic_black",
+          "text": "Here's the problem with that story. It gets the most important part completely backwards.",
+          "visual_tag": "kinetic_completely_backwards",
+          "sfx": "marker_scribble_hit"
+        },
+        {
+          "beat_id": "S1_B13",
+          "type": "narration",
+          "text": "BlackRock doesn't actually own those companies the way people think it does. The truth about how it controls so much of your daily life is way simpler—and honestly, way more unsettling.",
+          "visual_tag": "analyst_flips_screen_reveal_gears",
+          "sfx": "mechanical_flip_thud"
+        }
+      ]
+    },
+    {
+      "segment_id": 2,
+      "module": "scene_02_valet",
+      "slug": "valet_garage_and_proxy_votes",
+      "nominal_window": "0:55-2:20",
+      "beats": [
+        {
+          "beat_id": "S2_B01",
+          "type": "narration",
+          "text": "Let's kill the biggest myth first, because once you see through it, the whole machine clicks into place.",
+          "visual_tag": "analyst_shatters_myth_glass",
+          "sfx": "glass_click_lock"
+        },
+        {
+          "beat_id": "S2_B02",
+          "type": "narration",
+          "text": "BlackRock isn't sitting on $15.5 trillion of its own private cash, buying up Apple and Coca-Cola like a billionaire shopping on Amazon.",
+          "visual_tag": "crossed_out_billionaire_shopping_cart",
+          "sfx": "whoosh_snap"
+        },
+        {
+          "beat_id": "S2_B03",
+          "type": "narration",
+          "text": "Almost all of that money belongs to regular people and institutions—teachers' pensions, firefighters' retirement funds, university endowments, and probably your own 401(k) or brokerage account.",
+          "visual_tag": "everyday_savers_ramp_march",
+          "diegetic_label": "PENSIONS • ENDOWMENTS • 401(K)",
+          "sfx": "crowd_footsteps_warm"
+        },
+        {
+          "beat_id": "S2_B04",
+          "type": "narration",
+          "text": "Think of BlackRock like the world's biggest valet parking garage.",
+          "visual_tag": "colossal_spiral_valet_garage_reveal",
+          "diegetic_label": "BLACKROCK VALET — ASSETS UNDER MANAGEMENT",
+          "sfx": "deep_bass_boom"
+        },
+        {
+          "beat_id": "S2_B05",
+          "type": "narration",
+          "text": "Imagine a valet company that holds the keys to ten million cars. Does the valet own the Ferraris and Toyotas sitting in that lot? No. The drivers own them. If the drivers want their cars back tomorrow, the valet has to hand over the keys.",
+          "visual_tag": "valet_ten_million_keys_handoff",
+          "diegetic_counter": "10,000,000 KEYS",
+          "sfx": "keys_jingle_catch"
+        },
+        {
+          "beat_id": "S2_B06",
+          "type": "narration",
+          "text": "But while those cars are parked in the garage, the valet decides where every single one sits, who gets parked out front, and which cars get moved when there's a traffic jam.",
+          "visual_tag": "valet_control_booth_vip_lanes",
+          "sfx": "servo_switch"
+        },
+        {
+          "beat_id": "S2_B07",
+          "type": "narration",
+          "text": "That's what \"Assets Under Management\" means. In its Q3 2026 filings, BlackRock held positions across 5,805 different public companies, with its stock portfolio alone worth roughly $6.8 trillion.",
+          "visual_tag": "sec_13f_q3_2026_tile_matrix",
+          "diegetic_counter": "5,805 COMPANIES • $6.8T EQUITIES",
+          "sfx": "counter_roll_high"
+        },
+        {
+          "beat_id": "S2_B08",
+          "type": "narration",
+          "text": "So no—BlackRock can't just wake up tomorrow and tell Apple to shut down the iPhone. The profits still go to the everyday investors who bought BlackRock's funds.",
+          "visual_tag": "dividend_pipes_to_everyday_homes",
+          "sfx": "coin_stream_chime"
+        },
+        {
+          "beat_id": "S2_B09",
+          "type": "narration",
+          "text": "What BlackRock does get is something almost as powerful as ownership: your vote.",
+          "visual_tag": "glowing_proxy_ballot_close_reveal",
+          "diegetic_label": "PROXY VOTE",
+          "sfx": "deep_bass_boom"
+        },
+        {
+          "beat_id": "S2_B10",
+          "type": "narration",
+          "text": "When you own a tiny slice of Apple through an index fund, you almost never show up to Apple's annual shareholder meeting to vote on who sits on the board or how the CEO gets paid. So by default, the fund manager holding your shares casts the vote for you.",
+          "visual_tag": "empty_shareholder_hall_floating_ballots",
+          "diegetic_label": "ANNUAL SHAREHOLDER MEETING",
+          "sfx": "paper_flutter_swarm"
+        },
+        {
+          "beat_id": "S2_B11",
+          "type": "narration",
+          "text": "Multiply that by tens of millions of investors, and suddenly one company in New York isn't just parking the cars—it's sitting in the front row of almost every boardroom in America.",
+          "visual_tag": "valet_front_row_manhattan_boardroom",
+          "sfx": "gavel_heavy_thud"
+        }
+      ]
+    },
+    {
+      "segment_id": 3,
+      "module": "scene_03_1986_aladdin",
+      "slug": "1986_mistake_and_aladdin_glasses",
+      "nominal_window": "2:20-4:05",
+      "beats": [
+        {
+          "beat_id": "S3_B01",
+          "type": "narration",
+          "text": "The weirdest part? BlackRock didn't start out trying to rule the stock market. It started because one guy blew up a trade so badly it almost ended his career.",
+          "visual_tag": "analyst_rewinds_tape_to_1986",
+          "sfx": "vhs_rewind_whir"
+        },
+        {
+          "beat_id": "S3_B02",
+          "type": "narration",
+          "text": "Rewind to 1986. Larry Fink is a 33-year-old rising star at an investment bank called First Boston. He's running the mortgage bond desk—one of the hottest, most profitable corners of Wall Street. Everyone thinks he's next in line to run the bank.",
+          "visual_tag": "first_boston_1986_crt_trading_desk",
+          "diegetic_label": "FIRST BOSTON • 1986",
+          "sfx": "trading_floor_phones"
+        },
+        {
+          "beat_id": "S3_B03",
+          "type": "narration",
+          "text": "Then interest rates drop. Homeowners start refinancing their mortgages way faster than Fink's team expected. The hedges his desk put in place to protect themselves completely fail.",
+          "visual_tag": "rate_needle_plunge_hedge_dam_break",
+          "diegetic_label": "INTEREST RATES ↓ • REFI SURGE",
+          "sfx": "dam_crack_alarm"
+        },
+        {
+          "beat_id": "S3_B04",
+          "type": "narration",
+          "text": "In a single quarter—Q2 of 1986—Larry Fink's desk loses $100 million.",
+          "visual_tag": "crimson_minus_100m_ticker_crash",
+          "diegetic_counter": "-$100,000,000 (Q2 1986)",
+          "sfx": "deep_bass_boom"
+        },
+        {
+          "beat_id": "S3_B05",
+          "type": "narration",
+          "text": "Years later, Fink didn't sugarcoat it. He literally said:",
+          "visual_tag": "fink_alone_at_dark_desk",
+          "sfx": "room_ambience_tick"
+        },
+        {
+          "beat_id": "S3_B06",
+          "type": "kinetic_black",
+          "text": "\"I screwed up. And it was bad.\"",
+          "visual_tag": "kinetic_i_screwed_up",
+          "sfx": "marker_scribble_hit"
+        },
+        {
+          "beat_id": "S3_B07",
+          "type": "narration",
+          "text": "Inside Wall Street, a loss like that is radioactive. Within two years, he was out of First Boston.",
+          "visual_tag": "fink_rainy_wallstreet_exit_box",
+          "sfx": "rain_thunder_door"
+        },
+        {
+          "beat_id": "S3_B08",
+          "type": "narration",
+          "text": "So in 1988, Fink and seven partners started a tiny firm of their own with one obsession: never get blindsided by risk again. They called it BlackRock.",
+          "visual_tag": "eight_partners_1988_small_table",
+          "diegetic_label": "1988 • BLACKROCK",
+          "sfx": "pen_blueprint_sketch"
+        },
+        {
+          "beat_id": "S3_B09",
+          "type": "narration",
+          "text": "And instead of just hiring smarter traders, they built a piece of software to track every single risk hidden inside a portfolio. They named it Aladdin.",
+          "visual_tag": "aladdin_cyan_core_ignition",
+          "diegetic_label": "ALADDIN RISK ENGINE",
+          "sfx": "cyan_synth_powerup"
+        },
+        {
+          "beat_id": "S3_B10",
+          "type": "narration",
+          "text": "Today, Aladdin isn't some dusty spreadsheet. It's backed by roughly 5,500 engineers, financial modelers, and data experts, running through 5,000 different risk factors every single day—interest rates, wars, supply chains, inflation, real estate crashes.",
+          "visual_tag": "aladdin_5500_engineers_5000_risk_orbs",
+          "diegetic_counter": "5,500 ENGINEERS • 5,000 RISK FACTORS",
+          "sfx": "data_grid_pulse"
+        },
+        {
+          "beat_id": "S3_B11",
+          "type": "narration",
+          "text": "Here's the twist that made BlackRock untouchable: it didn't keep Aladdin locked in a vault. It started renting it out.",
+          "visual_tag": "open_vault_cyan_cables_rented_out",
+          "sfx": "vault_unlock_hum"
+        },
+        {
+          "beat_id": "S3_B12",
+          "type": "narration",
+          "text": "Rival banks, insurance companies, massive pension funds, even sovereign wealth funds pay BlackRock to run their own money through Aladdin. Think about that.",
+          "visual_tag": "rival_towers_plugging_into_aladdin",
+          "sfx": "data_grid_pulse"
+        },
+        {
+          "beat_id": "S3_B13",
+          "type": "kinetic_black",
+          "text": "Even BlackRock's competitors are looking at the global economy through BlackRock's glasses.",
+          "visual_tag": "kinetic_competitors_aladdin_glasses",
+          "sfx": "marker_scribble_hit"
+        }
+      ]
+    },
+    {
+      "segment_id": 4,
+      "module": "scene_04_2009_ishares_cta",
+      "slug": "2009_barclays_ishares_and_midroll_cta",
+      "nominal_window": "4:05-5:25",
+      "beats": [
+        {
+          "beat_id": "S4_B01",
+          "type": "narration",
+          "text": "Still, being the smartest risk-manager on Wall Street doesn't get you to $15.5 trillion. For that, you need a crisis.",
+          "visual_tag": "storm_clouds_over_wall_street_2008",
+          "sfx": "rain_thunder_door"
+        },
+        {
+          "beat_id": "S4_B02",
+          "type": "narration",
+          "text": "Enter 2009. The global financial system is on fire. Big banks are bleeding cash and selling off their crown jewels just to survive. One of them—the British bank Barclays—puts its asset management arm up for sale.",
+          "visual_tag": "burning_2009_banks_barclays_for_sale",
+          "diegetic_label": "2009 • BARCLAYS GLOBAL INVESTORS",
+          "sfx": "siren_fire_rumble"
+        },
+        {
+          "beat_id": "S4_B03",
+          "type": "narration",
+          "text": "BlackRock steps in and buys Barclays Global Investors for $13.5 billion.",
+          "visual_tag": "fink_acquires_barclays_chest_13_5b",
+          "diegetic_counter": "$13.5 BILLION DEAL",
+          "sfx": "gavel_heavy_thud"
+        },
+        {
+          "beat_id": "S4_B04",
+          "type": "narration",
+          "text": "Buried inside that deal is a brand you've definitely seen if you've ever opened an investing app: iShares.",
+          "visual_tag": "emerald_ishares_gem_unboxed",
+          "diegetic_label": "iSHARES ETFs",
+          "sfx": "emerald_chime_glow"
+        },
+        {
+          "beat_id": "S4_B05",
+          "type": "narration",
+          "text": "At the time, lots of Wall Street veterans thought passive index funds—ETFs—were boring. Why pay someone a tiny fraction of a percent to just track the S&P 500 when you could charge huge fees to pick \"winning\" stocks?",
+          "visual_tag": "smug_stock_pickers_laugh_at_etf",
+          "diegetic_label": "ACTIVE 2% FEE  vs  ETF 0.03%",
+          "sfx": "whoosh_snap"
+        },
+        {
+          "beat_id": "S4_B06",
+          "type": "narration",
+          "text": "Larry Fink saw what was coming. After the 2008 crash, regular people stopped trusting slick stock-pickers and poured trillions of dollars into cheap, simple index funds.",
+          "visual_tag": "investors_abandon_brokers_for_index_river",
+          "sfx": "cash_waterfall_roar"
+        },
+        {
+          "beat_id": "S4_B07",
+          "type": "narration",
+          "text": "And BlackRock was standing right at the entrance with the biggest bucket on Earth.",
+          "visual_tag": "colossal_blackrock_ishares_bucket",
+          "sfx": "cash_waterfall_roar"
+        },
+        {
+          "beat_id": "S4_B08",
+          "type": "narration",
+          "text": "Just look at the pace today: in the third quarter of 2026 alone, investors poured $205 billion of net new money into BlackRock—$135 billion of it straight into iShares ETFs. That's more than two billion dollars walking through the door every single day.",
+          "visual_tag": "q3_2026_205b_two_billion_per_day_doors",
+          "diegetic_counter": "+$205B Q3 2026 • +$2B / DAY",
+          "sfx": "counter_roll_high"
+        },
+        {
+          "beat_id": "S4_B09",
+          "type": "visual_pause",
+          "duration_sec": 5.0,
+          "text": "",
+          "visual_tag": "five_second_golden_doors_skyline_pause",
+          "diegetic_counter": "+$2,000,000,000 / DAY",
+          "sfx": "ambient_chord_swell"
+        },
+        {
+          "beat_id": "S4_B10",
+          "type": "narration",
+          "text": "If you're enjoying how this actually works under the hood—without the conspiracy fluff—hit subscribe to Notebook Trillions right now. We break down the hidden money machines behind everyday life every week. And drop a quick comment below: do you think one company managing $15 trillion is just smart business, or way too much power in one place?",
+          "visual_tag": "notebook_trillions_midroll_cta_overlook",
+          "diegetic_label": "SUBSCRIBE • NOTEBOOK TRILLIONS",
+          "sfx": "bell_subscribe_ding"
+        }
+      ]
+    },
+    {
+      "segment_id": 5,
+      "module": "scene_05_big_three",
+      "slug": "big_three_common_ownership_paradox",
+      "nominal_window": "5:25-6:55",
+      "beats": [
+        {
+          "beat_id": "S5_B01",
+          "type": "narration",
+          "text": "Now here's where things get genuinely strange.",
+          "visual_tag": "camera_tilts_into_shadowed_plaza",
+          "sfx": "room_ambience_tick"
+        },
+        {
+          "beat_id": "S5_B02",
+          "type": "narration",
+          "text": "BlackRock isn't even alone. Together with Vanguard and State Street, economists call them the \"Big Three.\"",
+          "visual_tag": "big_three_monoliths_rise",
+          "diegetic_label": "BLACKROCK • VANGUARD • STATE STREET",
+          "sfx": "stone_pillar_rise"
+        },
+        {
+          "beat_id": "S5_B03",
+          "type": "narration",
+          "text": "Back in 1998, the Big Three held about 5% of the average S&P 500 company. Today, they hold over 20%—and because so many individual investors never bother voting their shares, those three firms cast roughly 25% of all votes in S&P 500 board elections.",
+          "visual_tag": "sp500_pie_5_to_25_percent_votes",
+          "diegetic_counter": "1998: 5%  →  TODAY: 25% OF VOTES",
+          "sfx": "counter_roll_high"
+        },
+        {
+          "beat_id": "S5_B04",
+          "type": "narration",
+          "text": "Now pause and think about what that does to competition.",
+          "visual_tag": "analyst_steps_into_boxing_arena",
+          "sfx": "boxing_bell_single"
+        },
+        {
+          "beat_id": "S5_B05",
+          "type": "narration",
+          "text": "BlackRock is one of the largest shareholders in Coca-Cola... and also one of the largest shareholders in Pepsi. It's right at the top of Apple... and Microsoft. Visa... and Mastercard. Walmart... and Costco.",
+          "visual_tag": "rival_duos_montage_arena",
+          "diegetic_label": "COKE vs PEPSI • APPLE vs MICROSOFT",
+          "sfx": "whoosh_snap"
+        },
+        {
+          "beat_id": "S5_B06",
+          "type": "narration",
+          "text": "In economics, this has a name: common ownership.",
+          "visual_tag": "overhead_common_ownership_strings",
+          "diegetic_label": "COMMON OWNERSHIP",
+          "sfx": "deep_bass_boom"
+        },
+        {
+          "beat_id": "S5_B07",
+          "type": "narration",
+          "text": "If you only own Coca-Cola, you want Coke to crush Pepsi—even if that means slashing prices and fighting a brutal price war.",
+          "visual_tag": "coke_slashes_price_war_coins_spill",
+          "diegetic_label": "$1.99 → $0.99 PRICE WAR",
+          "sfx": "sword_price_slash"
+        },
+        {
+          "beat_id": "S5_B08",
+          "type": "narration",
+          "text": "Wait. What if you own huge chunks of both Coke and Pepsi?",
+          "visual_tag": "camera_whips_up_to_shared_owner_bridge",
+          "sfx": "whoosh_snap"
+        },
+        {
+          "beat_id": "S5_B09",
+          "type": "narration",
+          "text": "A price war just hurts both of your investments. You'd much rather both companies keep prices high, play nice, and steadily grow their margins.",
+          "visual_tag": "rival_ceos_toast_rising_margins",
+          "diegetic_label": "HIGH MARGINS ↑",
+          "sfx": "glasses_clink_chime"
+        },
+        {
+          "beat_id": "S5_B10",
+          "type": "narration",
+          "text": "Economists still fiercely argue over how much common ownership actually raises prices at the grocery store. There's no smoking-gun email where Larry Fink calls Coke and Pepsi and tells them to raise prices—that would be wildly illegal.",
+          "visual_tag": "shredded_smoking_gun_email_myth",
+          "diegetic_label": "NO SECRET EMAIL",
+          "sfx": "paper_shredder_buzz"
+        },
+        {
+          "beat_id": "S5_B11",
+          "type": "narration",
+          "text": "But CEOs aren't blind. They know exactly who signs off on their board seats every spring. You don't need a secret conspiracy when everyone in the room has the same financial incentive.",
+          "visual_tag": "ceos_glance_at_front_row_board_stamp",
+          "sfx": "gavel_heavy_thud"
+        }
+      ]
+    },
+    {
+      "segment_id": 6,
+      "module": "scene_06_physical_world",
+      "slug": "2024_2026_physical_infrastructure_pivot",
+      "nominal_window": "6:55-8:20",
+      "beats": [
+        {
+          "beat_id": "S6_B01",
+          "type": "narration",
+          "text": "And if you thought this story ended with the stock market, look at what BlackRock has been quietly doing between 2024 and 2026.",
+          "visual_tag": "timeline_2024_2026_steel_horizon",
+          "diegetic_label": "2024 — 2026 PIVOT",
+          "sfx": "deep_bass_boom"
+        },
+        {
+          "beat_id": "S6_B02",
+          "type": "narration",
+          "text": "Stocks are just paper. They're easy to trade, and fees on index funds have gotten razor-thin. So BlackRock decided to move into something you can't just click away from: the physical bones of the real world.",
+          "visual_tag": "paper_stocks_dissolve_into_steel_bones",
+          "sfx": "subterranean_drill_dive"
+        },
+        {
+          "beat_id": "S6_B03",
+          "type": "narration",
+          "text": "First, in October 2024, BlackRock paid $12.5 billion to buy Global Infrastructure Partners—a powerhouse managing roughly $170 billion across more than 100 countries in airports, energy pipelines, and power grids.",
+          "visual_tag": "oct_2024_gip_airports_pipelines_grids",
+          "diegetic_counter": "OCT 2024: GIP $12.5B • $170B INFRA",
+          "sfx": "jet_turbine_grid_hum"
+        },
+        {
+          "beat_id": "S6_B04",
+          "type": "narration",
+          "text": "Then in July 2025, it closed a deal for HPS Investment Partners, adding about $157 billion in private credit—meaning instead of companies borrowing from traditional banks, they're increasingly borrowing directly from BlackRock-managed funds.",
+          "visual_tag": "july_2025_hps_157b_private_credit_vault",
+          "diegetic_counter": "JUL 2025: HPS +$157B PRIVATE CREDIT",
+          "sfx": "vault_unlock_hum"
+        },
+        {
+          "beat_id": "S6_B05",
+          "type": "narration",
+          "text": "And then came the biggest bet yet. In July 2026, a BlackRock-backed consortium closed a roughly $40 billion takeover of Aligned Data Centers—the massive physical warehouses powering AI and cloud computing.",
+          "visual_tag": "july_2026_aligned_40b_ai_data_centers",
+          "diegetic_counter": "JUL 2026: $40B ALIGNED AI DATA CENTERS",
+          "sfx": "data_center_sub_pulse"
+        },
+        {
+          "beat_id": "S6_B06",
+          "type": "narration",
+          "text": "Zoom out and look at that picture.",
+          "visual_tag": "aerial_pullback_above_connected_city",
+          "sfx": "whoosh_snap"
+        },
+        {
+          "beat_id": "S6_B07",
+          "type": "narration",
+          "text": "When you stream a show, ask an AI a question, pay for groceries, or turn on the lights, BlackRock isn't just holding the stock of the company on the label anymore. Increasingly, its funds are backing the private loans, the energy grids, and the AI data centers running underneath all of it.",
+          "visual_tag": "house_xray_underworld_cables_diorama",
+          "diegetic_label": "PRIVATE LOANS • POWER GRIDS • AI DATA CENTERS",
+          "sfx": "data_grid_pulse"
+        }
+      ]
+    },
+    {
+      "segment_id": 7,
+      "module": "scene_07_gravity_ending",
+      "slug": "gravity_well_mirror_and_endscreen",
+      "nominal_window": "8:20-End",
+      "beats": [
+        {
+          "beat_id": "S7_B01",
+          "type": "narration",
+          "text": "So does BlackRock \"own everything you buy\"?",
+          "visual_tag": "dark_spotlight_leather_chair_back",
+          "sfx": "room_ambience_tick"
+        },
+        {
+          "beat_id": "S7_B02",
+          "type": "kinetic_black",
+          "text": "No. There's no Bond villain in a leather chair buying your toothpaste.",
+          "visual_tag": "kinetic_no_bond_villain",
+          "sfx": "marker_scribble_hit"
+        },
+        {
+          "beat_id": "S7_B03",
+          "type": "narration",
+          "text": "The reality is actually a lot more ironic. Millions of ordinary people just wanted a safe, cheap, boring way to retire. They put their paychecks into index funds, pensions, and 401(k)s—and without anyone voting for it, that collective pool of everyday savings snowballed into a $15.5 trillion gravity well sitting at the center of stocks, corporate votes, private lending, and physical infrastructure.",
+          "visual_tag": "orbital_15_5t_paycheck_gravity_well",
+          "diegetic_counter": "$15.5 TRILLION GRAVITY WELL",
+          "sfx": "ambient_chord_swell"
+        },
+        {
+          "beat_id": "S7_B04",
+          "type": "narration",
+          "text": "Which leaves one question nobody in Washington or Wall Street has a clean answer to yet:",
+          "visual_tag": "capitol_and_wallstreet_facing_well",
+          "sfx": "room_ambience_tick"
+        },
+        {
+          "beat_id": "S7_B05",
+          "type": "narration",
+          "text": "Is BlackRock just a giant mirror reflecting our own retirement accounts—or has one company grown too central to the entire global economy to ever be untangled?",
+          "visual_tag": "giant_mirror_savers_vs_tangled_skyline",
+          "sfx": "emerald_chime_glow"
+        },
+        {
+          "beat_id": "S7_B06",
+          "type": "narration",
+          "text": "Tell me where you land in the comments—and if you want to see how Visa and Mastercard quietly tax almost every swipe you make, click this video right here.",
+          "visual_tag": "endscreen_handoff_visa_mastercard_card",
+          "diegetic_label": "WATCH NEXT: VISA & MASTERCARD",
+          "sfx": "bell_subscribe_ding"
+        },
+        {
+          "beat_id": "S7_B07",
+          "type": "endscreen_hold",
+          "duration_sec": 12.0,
+          "text": "",
+          "visual_tag": "animated_endscreen_ambient_loop",
+          "diegetic_label": "NOTEBOOK TRILLIONS",
+          "sfx": "ambient_chord_swell"
+        }
+      ]
+    }
+  ]
+}

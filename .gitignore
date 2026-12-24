@@ -1,0 +1,17 @@
+# Local toolchains & virtual environments
+.cache/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Generated large binary audio/video build artifacts (rebuilt or mirrored on Drive/Colab)
+blackrock_doc_studio/build/
+blackrock_doc_studio/exports/
+*.blend1
+*.mp4
+*.wav
+
+# OS metadata
+.DS_Store
+Thumbs.db
