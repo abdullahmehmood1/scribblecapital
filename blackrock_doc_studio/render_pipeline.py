@@ -235,10 +235,29 @@ def _run_blender_internal_worker(worker_json_path: str) -> None:
         print(
             f"[Render {idx}/{len(shots)}] {sid} ({shot['visual_tag']} | {dur_frames}f | "
             f"cam={shot['camera']['size']}/{shot['camera']['angle']}/{shot['camera']['motion']} | "
-            f"engine={telem['selected_engine']})...",
+            f"engine={telem['selected_engine']} | gpu={telem['cycles_gpu_backend']})...",
             flush=True,
         )
-        bpy.ops.render.render(animation=True)
+
+        # Live per-10-frame progress reporter so Colab never looks frozen during a shot
+        frame_counter = {"n": 0, "t_shot": time.time()}
+
+        def _on_frame_done(_scene, _depsgraph=None):
+            frame_counter["n"] += 1
+            n = frame_counter["n"]
+            if n == 1 or n % 12 == 0 or n == dur_frames:
+                elapsed = max(0.01, time.time() - frame_counter["t_shot"])
+                print(
+                    f"    [{sid}] frame {n}/{dur_frames} ({elapsed / n:.2f}s/f | elapsed {elapsed:.1f}s)",
+                    flush=True,
+                )
+
+        bpy.app.handlers.render_post.clear()
+        bpy.app.handlers.render_post.append(_on_frame_done)
+        try:
+            bpy.ops.render.render(animation=True)
+        finally:
+            bpy.app.handlers.render_post.clear()
 
         rendered_jpgs = sorted(shot_frames_dir.glob(f"{sid}_*.jpg"))
         if len(rendered_jpgs) < dur_frames:
@@ -520,8 +539,26 @@ def main() -> None:
         if use_xvfb and shutil.which("xvfb-run"):
             cmd = ["xvfb-run", "-a", "-s", "-screen 0 1920x1080x24"] + cmd
 
-        print(f"[Batch {batch_idx}/{total_batches}] Launching Blender worker for {batch[0]['shot_id']}..{batch[-1]['shot_id']}...")
-        subprocess.run(cmd, check=True)
+        print(f"[Batch {batch_idx}/{total_batches}] Launching Blender worker for {batch[0]['shot_id']}..{batch[-1]['shot_id']}...", flush=True)
+        env = os.environ.copy()
+        env["PYTHONUNBUFFERED"] = "1"
+        proc = subprocess.Popen(
+            cmd,
+            env=env,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.STDOUT,
+            text=True,
+            bufsize=1,
+        )
+        assert proc.stdout is not None
+        for line in proc.stdout:
+            # Filter noisy Blender per-frame 'Fra:...' spam and blank lines while keeping live progress & errors
+            if not line.strip() or line.startswith("Fra:") or line.startswith("Saved:") or line.startswith("Time:"):
+                continue
+            print(line, end="", flush=True)
+        rc = proc.wait()
+        if rc != 0:
+            raise subprocess.CalledProcessError(rc, cmd)
         if not args.dry_run and args.scale == 1.0:
             save_checkpoint(selected, ffprobe_bin, mirror_dir)
 

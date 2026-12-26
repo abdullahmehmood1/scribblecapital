@@ -45,11 +45,8 @@ def configure_render_session(
     cycles_addon = bpy.context.preferences.addons.get("cycles")
     if cycles_addon is not None:
         cprefs = cycles_addon.preferences
-        order = (
-            ["CUDA", "OPTIX", "HIP", "ONEAPI", "METAL"]
-            if platform.system() == "Linux"
-            else ["OPTIX", "CUDA", "HIP", "ONEAPI", "METAL"]
-        )
+        # Prefer OPTIX first on NVIDIA GPUs (T4/L4/A100 RT+Tensor cores are ~2x faster than CUDA)
+        order = ["OPTIX", "CUDA", "HIP", "ONEAPI", "METAL"]
         for backend in order:
             try:
                 cprefs.compute_device_type = backend
@@ -87,37 +84,38 @@ def configure_render_session(
     if "EEVEE" in selected_engine and hasattr(scene, "eevee"):
         ee = scene.eevee
         if hasattr(ee, "taa_render_samples"):
-            ee.taa_render_samples = max(8, samples)
+            ee.taa_render_samples = max(4, samples)
         if hasattr(ee, "use_raytracing"):
             ee.use_raytracing = False
         if hasattr(ee, "use_gtao"):
-            ee.use_gtao = True
+            ee.use_gtao = False
         if hasattr(ee, "use_bloom"):
             ee.use_bloom = True
         if hasattr(ee, "use_shadows"):
             ee.use_shadows = True
     elif selected_engine == "CYCLES":
         scene.cycles.device = "GPU" if gpu_backend != "NONE" else "CPU"
-        scene.cycles.samples = max(10, samples)
+        scene.cycles.samples = max(6, samples)
         scene.cycles.use_adaptive_sampling = True
-        scene.cycles.adaptive_threshold = 0.05
-        scene.cycles.max_bounces = 3
+        scene.cycles.adaptive_threshold = 0.06
+        scene.cycles.max_bounces = 2
         scene.cycles.diffuse_bounces = 1
-        scene.cycles.glossy_bounces = 2
+        scene.cycles.glossy_bounces = 1
+        scene.cycles.transmission_bounces = 0
         scene.cycles.transparent_max_bounces = 2
         scene.cycles.volume_bounces = 0
-        if hasattr(scene.cycles, "use_denoising"):
+        if hasattr(scene.render, "use_persistent_data"):
+            scene.render.use_persistent_data = True
+        # Only enable GPU OPTIX denoiser; avoid slow CPU OpenImageDenoise on 2-vCPU Colab VMs
+        if gpu_backend == "OPTIX" and hasattr(scene.cycles, "use_denoising"):
             scene.cycles.use_denoising = True
-        if hasattr(scene.cycles, "denoiser"):
-            try:
-                scene.cycles.denoiser = "OPENIMAGEDENOISE"
-            except Exception:
-                pass
-        if hasattr(scene.cycles, "denoising_prefilter"):
-            try:
-                scene.cycles.denoising_prefilter = "FAST"
-            except Exception:
-                pass
+            if hasattr(scene.cycles, "denoiser"):
+                try:
+                    scene.cycles.denoiser = "OPTIX"
+                except Exception:
+                    scene.cycles.use_denoising = False
+        elif hasattr(scene.cycles, "use_denoising"):
+            scene.cycles.use_denoising = False
 
     # Crisp editorial contrast view transform
     try:
